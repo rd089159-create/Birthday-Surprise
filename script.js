@@ -22,7 +22,6 @@ window.addEventListener("load", () => {
 
 });
 const galaxy = document.getElementById("galaxy");
-const startBtn = document.getElementById("startBtn");
 const heartScene = document.getElementById("heartScene");
 const continueBtn = document.getElementById("continueBtn");
 const envelopeScene = document.getElementById("envelopeScene");
