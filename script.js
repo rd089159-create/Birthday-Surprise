@@ -360,6 +360,8 @@ cutCake.addEventListener("click",()=>{
         finalMessage.style.display="block";
 
     }
+
+   lastSurpriseBtn.style.display="block";
     
     for(let i=0;i<15;i++){
 
