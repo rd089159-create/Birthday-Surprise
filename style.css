@@ -1180,24 +1180,6 @@ max-width:700px;
 
 }
 
-#endingScene::before{
-
-content:"❤️ ✨ 🎉 ❤️ ✨";
-
-position:absolute;
-
-top:20px;
-
-left:50%;
-
-transform:translateX(-50%);
-
-font-size:28px;
-
-animation:floatHearts 3s infinite alternate;
-
-}
-
 @keyframes floatHearts{
 
 0%{
