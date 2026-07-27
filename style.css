@@ -17,13 +17,6 @@ body{
     color:white;
 }
 
-body{
-    background:#050816;
-    overflow-x:hidden;
-    overflow-y:auto;
-    color:white;
-}
-
 html, body{
     min-height:100%;
     height:auto;
