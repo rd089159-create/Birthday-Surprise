@@ -1217,3 +1217,19 @@ transform:translateX(-50%) translateY(15px);
     display:none;
     margin:40px auto;
 }
+.intro-message{
+    margin:25px 0;
+    color:#fff;
+    text-align:center;
+    animation:fadeIn 2s ease;
+}
+
+.intro-message h2{
+    color:#ffd700;
+    margin-bottom:15px;
+}
+
+.intro-message p{
+    line-height:1.8;
+    font-size:17px;
+}
