@@ -15,7 +15,34 @@ window.addEventListener("load", () => {
         loader.style.opacity = "0";
 
         setTimeout(() => {
+
             loader.style.display = "none";
+
+            // Countdown Start
+            let count = 7;
+
+            startBtn.disabled = true;
+
+            startBtn.innerHTML = "⏳ Please Wait... " + count;
+
+            const timer = setInterval(() => {
+
+                count--;
+
+                startBtn.innerHTML = "⏳ Please Wait... " + count;
+
+                if(count <= 0){
+
+                    clearInterval(timer);
+
+                    startBtn.innerHTML = "❤️ Touch To Begin ❤️";
+
+                    startBtn.disabled = false;
+
+                }
+
+            },1000);
+
         }, 800);
 
     }, 2500);
@@ -23,6 +50,7 @@ window.addEventListener("load", () => {
 });
 
 const galaxy = document.getElementById("galaxy");
+const startBtn = document.getElementById("startBtn");
 const heartScene = document.getElementById("heartScene");
 const continueBtn = document.getElementById("continueBtn");
 const envelopeScene = document.getElementById("envelopeScene");
