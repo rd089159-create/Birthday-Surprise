@@ -72,7 +72,7 @@ cover.style.zIndex = "1";
     },500);
 
 });
-const letterMessage = `Dear Soniya ❤️,
+const letterMessage = `MY Dear khadusss ❤️,
 
 Happy Birthday...
 
@@ -125,7 +125,7 @@ To yaad rakhna, kahin na kahin ek insaan aisa bhi hai jo bina kisi matlab ke tum
 Kuch feelings ka milna zaroori nahi hota...
 Kuch feelings bas isliye khoobsurat hoti hain kyunki wo dil se nikli hoti hain.
 
-Happy Birthday Soniya ❤️
+Happy Birthday betuuuu ❤️
 
 Tumhari life hamesha happiness, success aur beautiful memories se bhari rahe.
 
