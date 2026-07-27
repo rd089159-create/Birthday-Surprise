@@ -15,40 +15,12 @@ window.addEventListener("load", () => {
         loader.style.opacity = "0";
 
         setTimeout(() => {
-
             loader.style.display = "none";
-
-            // Countdown Start
-            let count = 7;
-
-            startBtn.disabled = true;
-
-            startBtn.innerHTML = "⏳ Please Wait... " + count;
-
-            const timer = setInterval(() => {
-
-                count--;
-
-                startBtn.innerHTML = "⏳ Please Wait... " + count;
-
-                if(count <= 0){
-
-                    clearInterval(timer);
-
-                    startBtn.innerHTML = "❤️ Touch To Begin ❤️";
-
-                    startBtn.disabled = false;
-
-                }
-
-            },1000);
-
         }, 800);
 
     }, 2500);
 
 });
-
 const galaxy = document.getElementById("galaxy");
 const startBtn = document.getElementById("startBtn");
 const heartScene = document.getElementById("heartScene");
@@ -67,6 +39,7 @@ const lastSurpriseBtn = document.getElementById("lastSurpriseBtn");
 const endingScene = document.getElementById("endingScene");
 
 startBtn.addEventListener("click", () => {
+
 
     galaxy.style.display = "none";
     heartScene.style.display = "flex";
